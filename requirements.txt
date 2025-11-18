@@ -1,0 +1,31 @@
+# Core libraries
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+
+# Computer Vision & Gesture detection
+opencv-python==4.9.0.80
+mediapipe==0.10.14
+
+# Deep Learning (Emotion Recognition)
+tensorflow==2.16.2
+keras==3.5.0
+
+# Machine Learning utilities
+scikit-learn==1.5.2
+joblib==1.4.2
+
+# Visualization & Debugging
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Music Player
+pygame==2.6.1
+
+# Image handling
+Pillow==11.0.0
+
+# System & Utils
+tqdm==4.66.5
+h5py==3.12.1
+protobuf==4.25.5
